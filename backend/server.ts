@@ -15,6 +15,10 @@ app.use(cors({
     "https://pollpoint-six.vercel.app"
   ]
 }));
+// Homepage route
+app.get("/", (req, res) => {
+  res.send("Welcome to PollPoint Backend! API is running successfully.");
+});
 app.use(express.json());
 
 // Test API
